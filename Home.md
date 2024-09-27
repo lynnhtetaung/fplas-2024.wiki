@@ -15,8 +15,7 @@
  	- [Exercise-4](#exercise-4)
   	- [Exercise-5](#exercise-5)
 5. 📑 [Answer File](#5-answer-file) 
-6. 🔖 [Answer File Submission Links](#6-answer-file-submission-links) 
-7. 📝 [System Usage Feedback](#6-system-usage-feedback) 
+6. 📝 [Answer File Submission & System Usage Feedback ](#6-answer-file-submission-links) 
 
 <hr style="border-top: 2px solid #333;">
 
@@ -154,8 +153,8 @@ docker compose up
 <a href="#flutter-programming-assistant-system-with-docker" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
 
-## 6. Answer File Submission Links
-> After finished the exercises, student need to submit from **studentID_Flutter_CMP_Basic_p1.dart** to  **studentID_Flutter_CMP_Basic_p5.dart** for 5  exercises to the email **lynnhtetaung@s.okayama-u.ac.jp**.
+## 6. Answer File Submission Links & System Usage Feedback
+> After finished the exercises, student need to submit answer files of 5 exercises from **studentID_Flutter_CMP_Basic_p1.dart** to  **studentID_Flutter_CMP_Basic_p5.dart** to the Google form **https://forms.gle/BrxTEY87hmqSJQiD6**.
 > 
 > To submit 5 exercises files are the following format .
 - **studentID_Flutter_CMP_Basic_p1.dart** (e.g, 51D27703_Flutter_CMP_Basic_p1.dart)
@@ -164,11 +163,7 @@ docker compose up
 - **studentID_Flutter_CMP_Basic_p4.dart** (e.g, 51D27703_Flutter_CMP_Basic_p4.dart)
 - **studentID_Flutter_CMP_Basic_p5.dart** (e.g, 51D27703_Flutter_CMP_Basic_p5.dart)
 
-<a href="#flutter-development-environment-in-docker-container" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
-<hr style="border-top: 2px solid #333;">
-
-## 7. System Usage Feedback
-> Please access the following **Google form** for taking survey usage of this system
+> Please access the following **Google form** for answer file submission and taking survey usage of this system.
   
 - 📝 https://forms.gle/BrxTEY87hmqSJQiD6
 
