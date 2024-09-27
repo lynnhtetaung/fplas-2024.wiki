@@ -109,6 +109,13 @@ cd Desktop
 git clone https://github.com/lynnhtetaung/fplas-2024.git
 ```
 
+> **Modify** the line 8 to be the same with your PC Desktop directory
+- from **/c/Users/User/Desktop/results:/app/addon/output  # Mount path for results folder host:container**
+```
+/c/your_directory/Desktop/results:/app/addon/output  # Mount path for results folder host:container```
+```
+
+
 > **Run** the command to start the Docker containers ****
 
 ```
