@@ -185,11 +185,23 @@ docker compose up
 
 ## 4. About Exercises
 > Student can see 5 sample flutter exercises in the FPLAS's web page via browser. Students need to modify these exercises according to the modification guidance. 
-### Exercise-1
 
 > **Read** the modification gudiance and **Modify** the given source codes as same as **expected result**.
-      
+
+### Exercise-1
 ![e1](https://github.com/soethandaraung395/YASASHI-NPLAS/blob/docker-deploy/public/images/exercise1.png)
+
+### Exercise-2
+![e1](https://github.com/soethandaraung395/YASASHI-NPLAS/blob/docker-deploy/public/images/exercise2.png)
+
+### Exercise-3
+![e1](https://github.com/soethandaraung395/YASASHI-NPLAS/blob/docker-deploy/public/images/exercise3.png)
+
+### Exercise-4
+![e1](https://github.com/soethandaraung395/YASASHI-NPLAS/blob/docker-deploy/public/images/exercise4.png)
+
+### Exercise-5
+![e1](https://github.com/soethandaraung395/YASASHI-NPLAS/blob/docker-deploy/public/images/exercise5.png)
 
 > [!CAUTION]
 > It will display error image, if the source codes happened **Error** in our FPLAS platform.
