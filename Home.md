@@ -222,7 +222,7 @@ docker compose up
 <hr style="border-top: 2px solid #333;">
 
 ## 6. Answer File Submission Links & System Usage Feedback
-> After finished the exercises, student need to submit answer files of 5 exercises from **studentID_Flutter_CMP_Basic_p1.dart** to  **studentID_Flutter_CMP_Basic_p5.dart** to the Google form **https://forms.gle/BrxTEY87hmqSJQiD6**.
+> After finished the exercises, student need to submit answer files of 5 exercises from **studentID_Flutter_CMP_Basic_p1.dart** to  **studentID_Flutter_CMP_Basic_p5.dart** to the Google form below.
 > 
 > To submit 5 exercises files are the following format .
 - **studentID_Flutter_CMP_Basic_p1.dart** (e.g, 51D27703_Flutter_CMP_Basic_p1.dart)
