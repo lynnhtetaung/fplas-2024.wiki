@@ -49,7 +49,8 @@ You can see the details of the system user web pages step by step in the link be
 ## 3. Procedure according to OS
 - Depending on the Operating System, the way is different. Therefore, please follow the procedure according to the conrrespondence OS.
 ##
-### Windows and Linux (Ubuntu)
+
+### Windows
 
 > **Get** 3 docker images, which has FPLAS's frontend, backend and nginx environments.
 ```
@@ -68,6 +69,55 @@ cd Desktop
 - docker-compose.yml to execute pulled 3 docker images.
 ```
 git clone https://github.com/lynnhtetaung/fplas-2024.git
+```
+
+> **Modify** the line 8 to be the same with your PC Desktop directory
+- from **- /home/lynnhtetaung/Desktop/results:/app/addon/output** to
+```
+eg. /c/your_pc_username/Desktop/results:/app/addon/output or C:/Users/username/Desktop
+```
+
+> **Run** the command to start the Docker containers ****
+
+```
+docker compose up
+```
+
+
+> **Open** Chrome browser and navigate to **http://localhost:4000/**
+
+<p align="center">
+ <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page1.png" alt="flutter" width="800" />
+</p>
+
+
+<a href="#flutter-development-environment-in-docker-container" style="font-size: 0.1px; color: #FF0000;">if back to top ↑</a>
+<hr style="border-top: 2px solid #333;">
+
+### Linux (Ubuntu)
+> **Get** 3 docker images, which has FPLAS's frontend, backend and nginx environments.
+```
+docker pull 24091997/fplas-backend-2024:v1
+docker pull 24091997/fplas-nginx-2024:v1
+docker pull 24091997/fplas-frontend-2024:v1
+```
+
+> **Go** the Desktop directory****
+
+```
+cd Desktop
+```
+
+> **Clone** the project from Github, which has
+- docker-compose.yml to execute pulled 3 docker images.
+```
+git clone https://github.com/lynnhtetaung/fplas-2024.git
+```
+
+> **Modify** the line 8 to be the same with your PC Desktop directory
+- from **- /home/lynnhtetaung/Desktop/results:/app/addon/output** to
+```
+eg. - /home/your_pc_username/Desktop/results:/app/addon/output  # Mount path for results folder host:container
 ```
 
 > **Run** the command to start the Docker containers ****
@@ -110,9 +160,9 @@ git clone https://github.com/lynnhtetaung/fplas-2024.git
 ```
 
 > **Modify** the line 8 to be the same with your PC Desktop directory
-- from **/c/Users/User/Desktop/results:/app/addon/output  # Mount path for results folder host:container**
+- from **- /home/lynnhtetaung/Desktop/results:/app/addon/output** to
 ```
-/c/your_directory/Desktop/results:/app/addon/output  # Mount path for results folder host:container```
+eg. /Users/username/Desktop/results:/app/addon/output
 ```
 
 
@@ -121,7 +171,6 @@ git clone https://github.com/lynnhtetaung/fplas-2024.git
 ```
 docker compose up
 ```
-
 
 > **Open** Chrome browser and navigate to **http://localhost:4000/**
 
