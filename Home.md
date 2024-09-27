@@ -74,7 +74,7 @@ git clone https://github.com/lynnhtetaung/fplas-2024.git
 > **Modify** the line 8 to be the same with your PC Desktop directory
 - from **- /home/lynnhtetaung/Desktop/results:/app/addon/output** to
 ```
-eg. /c/your_pc_username/Desktop/results:/app/addon/output or C:/Users/username/Desktop
+eg. /c/your_pc_username/Desktop/results:/app/addon/output or C:/Users/username/Desktop/results:/app/addon/output
 ```
 
 > **Run** the command to start the Docker containers ****
@@ -117,7 +117,7 @@ git clone https://github.com/lynnhtetaung/fplas-2024.git
 > **Modify** the line 8 to be the same with your PC Desktop directory
 - from **- /home/lynnhtetaung/Desktop/results:/app/addon/output** to
 ```
-eg. - /home/your_pc_username/Desktop/results:/app/addon/output  # Mount path for results folder host:container
+eg. - /home/your_pc_username/Desktop/results:/app/addon/output
 ```
 
 > **Run** the command to start the Docker containers ****
