@@ -35,7 +35,9 @@ You can see the details of the system user web pages step by step in the link be
 <hr style="border-top: 2px solid #333;">
 
 ## 2. Prerequisites 
-- It is needed to install <strong>Docker desktop</strong>. <strong>if necessary,</strong> please download & reference the following user manual [plas_flutter_docker.pdf](https://github.com/soethandara/plas_flutter_docker/files/15453031/plas_flutter_docker.pdf)
+- Install <strong>Docker desktop</strong>. <strong>if necessary,</strong> please download & reference the following user manual [plas_flutter_docker.pdf](https://github.com/soethandara/plas_flutter_docker/files/15453031/plas_flutter_docker.pdf)
+
+- Install <strong>Git</strong> from this link. **https://git-scm.com/downloads**
 
 
 	|                                                        Tool                                                        | Install | URL                                                                                                     |
