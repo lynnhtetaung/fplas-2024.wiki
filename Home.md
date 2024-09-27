@@ -200,7 +200,7 @@ docker compose up
 <hr style="border-top: 2px solid #333;">
 
 ## 5. Answer File
-> Student need to submit each exercise's source code under the **Flutter_CMP_Basic** folder  (e.g. Flutter_CMP_Basic/studentID_Flutter_CMP_Basic_p1,dart in below.)
+> Student need to submit 5 exercises' source code under the **Desktop/results/Flutter_CMP_Basic** folder  (e.g. Flutter_CMP_Basic/studentID_Flutter_CMP_Basic_p1.dart in below.)
 
 - ```C://Desktop/results/Flutter_CMP_Basic/studentID_Flutter_CMP_Basic_p1.dart```  at **Windows**
 - ```cd Deskop/results/Flutter_CMP_Basic```  at **Linux**
