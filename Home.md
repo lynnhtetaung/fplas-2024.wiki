@@ -21,7 +21,7 @@
 
 ## 1. About the System 
 <p align="justify"> 
-Flutter Programmaing Learning Assistant System includes frontend, backend and webserver.
+Flutter Programming Learning Assistant System includes frontend, backend and webserver.
 You can see the details of the system user web pages step by step in the link below.
 <a href="https://github.com/lynnhtetaung/fplas-2024/wiki/FPLAS-System--Detail" style="font-size: 0.1px; color: #FF0000;">Details </a> (Right-click to open in new tab)
 
