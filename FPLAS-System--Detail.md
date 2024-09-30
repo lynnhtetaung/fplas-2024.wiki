@@ -58,7 +58,8 @@ Currently, our system can be only avaliable for ** Basic Grammar **. Please see 
 <hr style="border-top: 2px solid #333;">
 
 ## 5. Page 5
-> There is 5 exercises to take the assigments : Exercise 1 , Exercise 2, Exercise 3, Exercise 4, Exercise 5.
+> There is 5 exercises to take the assigments : Exercise 1 , Exercise 2, Exercise 3, Exercise 4, Exercise 5. Before you take the assignments, the remark will only show **Not Started** status. 
+After you take the assignments, it will change to **Completed** status. 
 
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page5.png" alt="flutter" width="900" />
