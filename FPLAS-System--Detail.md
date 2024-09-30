@@ -65,6 +65,11 @@ After you take the assignments, it will change to the **Completed** status.
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page5.png" alt="flutter" width="900" />
 </p>
 
+> Completed
+<p align="justify"> 
+  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page5-1.png" alt="flutter" width="900" />
+</p>
+
 <a href="#fplas-interface" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
 
 <hr style="border-top: 2px solid #333;">
