@@ -59,9 +59,6 @@ Currently, our system can be only avaliable for ** Basic Grammar **. Please see 
 
 ## 5. Page 5
 > There is 5 exercises to take the assigments : Exercise 1 , Exercise 2, Exercise 3, Exercise 4, Exercise 5.
-<p align="justify"> 
-  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page3.png" alt="flutter" width="900" />
-</p>
 
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page5.png" alt="flutter" width="900" />
