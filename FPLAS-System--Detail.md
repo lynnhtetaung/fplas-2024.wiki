@@ -16,6 +16,7 @@
 <hr style="border-top: 2px solid #333;">
 
 ## 1. Page 1
+> You will see the message to fill your **studentID** input box with disabled button. Go to next page.
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page1.png" alt="flutter" width="900" />
 </p>
@@ -25,6 +26,7 @@
 <hr style="border-top: 2px solid #333;">
 
 ## 2. Page 2
+> Fill your **studentID** and then the button will be enabled. Go to the next page.
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page2.png" alt="flutter" width="900" />
 </p>
@@ -34,6 +36,7 @@
 <hr style="border-top: 2px solid #333;">
 
 ## 3. Page 3
+> There is two card options : Flutter Exercise and Manual User Guide. If you click Flutter Exercise, you will see the type of Exercises in next page. If you click **Manual User Guide**, you will see the user guide of FPLAS system.
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page3.png" alt="flutter" width="900" />
 </p>
@@ -43,6 +46,9 @@
 <hr style="border-top: 2px solid #333;">
 
 ## 4. Page 4
+> Code Modification Problem (CMP) contains Basic Grammar, Intermediate and Advanced Level of Exercise. 
+Currently, our system can be only avaliable for ** Basic Grammar **. Please see the exercises by clicking **View Problem** button in next page.
+
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page4.png" alt="flutter" width="900" />
 </p>
@@ -52,6 +58,11 @@
 <hr style="border-top: 2px solid #333;">
 
 ## 5. Page 5
+> There is 5 exercises to take the assigments : Exercise 1 , Exercise 2, Exercise 3, Exercise 4, Exercise 5.
+<p align="justify"> 
+  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page3.png" alt="flutter" width="900" />
+</p>
+
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page5.png" alt="flutter" width="900" />
 </p>
@@ -61,6 +72,10 @@
 <hr style="border-top: 2px solid #333;">
 
 ## 6. Page 6
+> There is two layouts : left side displays Output in sample source code, Expected result and Modification guidance and Right side is Source Code editor.
+By reading the modification guidance, you have to modify the sample source code to get the correct answer.
+By clicking the **Run** button, you can run your source code to see the output. 
+
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page6.png" alt="flutter" width="900" />
 </p>
@@ -70,6 +85,7 @@
 <hr style="border-top: 2px solid #333;">
 
 ## 7. Page 7
+> It shows loading icon during the source code running.
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page7.png" alt="flutter" width="900" />
 </p>
@@ -79,6 +95,8 @@
 <hr style="border-top: 2px solid #333;">
 
 ## 8. Page 8
+> If you see 'No Difference Found', your source code is correct and score will get 100%.
+Check your latest source code **dart** file for each exercise under Desktop/Flutter_CMP_Basic.
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page8.png" alt="flutter" width="900" />
 </p>
@@ -88,6 +106,8 @@
 <hr style="border-top: 2px solid #333;">
 
 ## 9. Page 9
+> If you see 'Difference Found', your source code is still wrong and try to get the correct answer again.
+
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page9.png" alt="flutter" width="900" />
 </p>
