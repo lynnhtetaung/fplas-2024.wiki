@@ -95,8 +95,8 @@ By clicking the **Run** button, you can run your source code to see the output.
 <hr style="border-top: 2px solid #333;">
 
 ## 8. Page 8
-> If you see 'No Difference Found', your source code is correct and score will get 100%.
-Check your latest source code **dart** file for each exercise under Desktop/Flutter_CMP_Basic.
+> If you see 'Difference Found', your source code is still wrong and try to get the correct answer again.
+
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page8.png" alt="flutter" width="900" />
 </p>
@@ -106,8 +106,8 @@ Check your latest source code **dart** file for each exercise under Desktop/Flut
 <hr style="border-top: 2px solid #333;">
 
 ## 9. Page 9
-> If you see 'Difference Found', your source code is still wrong and try to get the correct answer again.
-
+> If you see 'No Difference Found', your source code is correct and score will get 100%.
+Check your latest source code **dart** file for each exercise under Desktop/Flutter_CMP_Basic.
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page9.png" alt="flutter" width="900" />
 </p>
