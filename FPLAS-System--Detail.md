@@ -16,7 +16,7 @@
 <hr style="border-top: 2px solid #333;">
 
 ## 1. Page 1
-> You will see the message to fill your **studentID** input box with disabled button. Go to next page.
+> You will see the message to fill your **studentID** input box with disabled button.
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page1.png" alt="flutter" width="900" />
 </p>
