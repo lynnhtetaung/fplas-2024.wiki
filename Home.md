@@ -65,19 +65,21 @@ docker pull 24091997/fplas-frontend-2024:v1
 cd Desktop
 ```
 
-> **Clone** the project from Github, which has
-- docker-compose.yml to execute pulled 3 docker images.
+> **Clone** the project from Github, which contains docker-compose.yml to execute pulled 3 docker images.
 ```
 git clone https://github.com/lynnhtetaung/fplas-2024.git
 ```
 
-> **Modify** the line 8 to be the same with your PC Desktop directory
-- from **- /home/lynnhtetaung/Desktop/results:/app/addon/output** to
+> **Modify** the line 8 to be the same with your PC's Desktop directory
 ```
-eg. /c/your_pc_username/Desktop/results:/app/addon/output (or) C:/Users/your_pc_username/Desktop/results:/app/addon/output
+**/home/lynnhtetaung/Desktop/results:/app/addon/output** 
+
+to
+
+/c/your_pc_username/Desktop/results:/app/addon/output (or) C:/Users/your_pc_username/Desktop/results:/app/addon/output
 ```
 
-> **Run** the command to start the Docker containers ****
+> **Run** the command to start the Docker containers after modifying.
 
 ```
 docker compose up
@@ -114,13 +116,16 @@ cd Desktop
 git clone https://github.com/lynnhtetaung/fplas-2024.git
 ```
 
-> **Modify** the line 8 to be the same with your PC Desktop directory
-- from **- /home/lynnhtetaung/Desktop/results:/app/addon/output** to
+> **Modify** the line 8 to be the same with your PC's Desktop directory
 ```
-eg. - /home/your_pc_username/Desktop/results:/app/addon/output
+**/home/lynnhtetaung/Desktop/results:/app/addon/output** 
+
+to
+
+/home/your_pc_username/Desktop/results:/app/addon/output
 ```
 
-> **Run** the command to start the Docker containers ****
+> **Run** the command to start the Docker containers after modifying.
 
 ```
 docker compose up
@@ -159,14 +164,16 @@ cd Desktop
 git clone https://github.com/lynnhtetaung/fplas-2024.git
 ```
 
-> **Modify** the line 8 to be the same with your PC Desktop directory
-- from **- /home/lynnhtetaung/Desktop/results:/app/addon/output** to
+> **Modify** the line 8 to be the same with your PC's Desktop directory
 ```
-eg. /Users/username/Desktop/results:/app/addon/output
+**/home/lynnhtetaung/Desktop/results:/app/addon/output** 
+
+to
+
+/Users/username/Desktop/results:/app/addon/output
 ```
 
-
-> **Run** the command to start the Docker containers ****
+> **Run** the command to start the Docker containers after modifying.
 
 ```
 docker compose up
