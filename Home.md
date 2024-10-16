@@ -70,7 +70,7 @@ cd Desktop
 git clone https://github.com/lynnhtetaung/fplas-2024.git
 ```
 
-> **Modify** the line 8 to be the same with your PC's Desktop directory
+> **Modify** this line to be the same with your PC's Desktop directory
 ```
 **/home/lynnhtetaung/Desktop/results:/app/addon/output** 
 
@@ -116,7 +116,7 @@ cd Desktop
 git clone https://github.com/lynnhtetaung/fplas-2024.git
 ```
 
-> **Modify** the line 8 to be the same with your PC's Desktop directory
+> **Modify** this line to be the same with your PC's Desktop directory
 ```
 **/home/lynnhtetaung/Desktop/results:/app/addon/output** 
 
@@ -164,7 +164,7 @@ cd Desktop
 git clone https://github.com/lynnhtetaung/fplas-2024.git
 ```
 
-> **Modify** the line 8 to be the same with your PC's Desktop directory
+> **Modify** this line to be the same with your PC's Desktop directory
 ```
 **/home/lynnhtetaung/Desktop/results:/app/addon/output** 
 
