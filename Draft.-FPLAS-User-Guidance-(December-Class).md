@@ -6,15 +6,15 @@
 3. 🖥 [Follow the procedure according to OS](#3-procedure-according-to-OS) 
 	- [Windows](#windows)
 	- [Linux (Ubuntu)](#linux-Ubuntu)
-	<!-- - [MacOS](#macos)
+	- [MacOS](#macos)
 		- [Intel Processor](#macos-intel-processor)
-		- [M1/2/3 Chip Processor](#macos-m-chip-processor) -->
+		- [M1/2/3 Chip Processor](#macos-m-chip-processor)
 4. 📜 [About Exercises](#4-about-exercises) 
-	<!-- - [Exercise-1](#exercise-1)
+        - [Exercise-1](#exercise-1)
 	- [Exercise-2](#exercise-2)
 	- [Exercise-3](#exercise-3)
  	- [Exercise-4](#exercise-4)
-  	- [Exercise-5](#exercise-5) -->
+  	- [Exercise-5](#exercise-5) 
 5. 📑 [Answer File](#5-answer-file) 
 6. 📝 [Answer File Submission & System Usage Feedback ](#6-answer-file-submission-links) 
 
@@ -144,7 +144,7 @@ docker compose up
 <a href="#flutter-programmaing-assistant-system-with-docker" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
 
-<!-- ### MacOS (Intel Processor, M Chip Processor)
+### MacOS (Intel Processor, M Chip Processor)
 > Apple's transition from Intel processors to its custom-designed chips (M1/2/3), starting with the M1 and subsequent iterations. Before their transition, Apple Mac computers used Intel processors. It is provided for both Intel and M chip processors.
 ##
 > **Get** 3 docker images on the **terminal**.
@@ -189,7 +189,6 @@ docker compose up
 <a href="#flutter-programmaing-assistant-system-with-docker" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
 
--->
 
 ## 4. About Exercises
 > First, fill **studentID** and click "Go to Exercise" button. 
